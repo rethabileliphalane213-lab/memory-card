@@ -1,16 +1,82 @@
-# React + Vite
+# Pokémon Memory Game 🎮
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React-based memory card game that uses Pokémon data from the PokéAPI. The goal is to select each Pokémon only once while the cards are shuffled after every selection.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Fetches Pokémon data from the PokéAPI
+- Displays Pokémon as interactive cards
+- Cards are shuffled after each selection
+- Tracks the player's current score
+- Tracks the best score
+- Prevents selecting the same Pokémon more than once
+- Responsive user interface
+- Game state updates dynamically using React
 
-## React Compiler
+## How to Play
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+1. Select a Pokémon card.
+2. The cards are shuffled after each selection.
+3. Select a different Pokémon each time.
+4. Selecting a Pokémon that has already been chosen ends the current round.
+5. Try to beat your best score.
 
-## Expanding the ESLint configuration
+## Built With
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **React**
+- **JavaScript**
+- **PokéAPI**
+- **HTML5**
+- **CSS3**
+- **Vite**
+
+## API
+
+Pokémon information is retrieved from the **PokéAPI**.
+
+The application uses the API to fetch Pokémon data and display it dynamically in the game.
+
+## Getting Started
+
+Clone the repository:
+
+```bash
+git clone YOUR_REPOSITORY_URL
+```
+
+Navigate into the project:
+
+```bash
+cd pokemon-memory-game
+```
+
+Install the dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+The application will be available at the local URL provided by Vite.
+
+## What I Learned
+
+This project helped me practice:
+
+- Building applications with React
+- Managing component state
+- Handling user interactions
+- Working with APIs and asynchronous requests
+- Rendering dynamic data
+- Using JavaScript array methods
+- Implementing game logic
+- Updating the UI based on application state
+
+## Project Purpose
+
+The Pokémon Memory Game was built to strengthen my React skills while practicing API integration, state management, and interactive frontend development.
